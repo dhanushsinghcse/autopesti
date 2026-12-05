@@ -1,6 +1,6 @@
 # Auto Pest-Gum Trap
 
-An Arduino Uno based pest trap that **cleans its own paper strip, applies fresh pest gum automatically**, and uses **UV/blue lights to attract insects**. Control it from your phone over Bluetooth.
+An Arduino Uno based pest trap that **cleans its own paper strip, applies fresh pest gum automatically**, and uses **UV/blue lights to attract insects**. Control it from your phone over Bluetooth
 
 ## Features
 - Automatic cycle: clean paper, then apply gum
